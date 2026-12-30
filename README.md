@@ -4,7 +4,7 @@ Official Android APK downloads for [Saag Animal Sanctuary](https://saaganimalsan
 
 ## Download
 
-Go to [Releases](https://github.com/guileston13/Saag-Releases/releases) and select the signed APK attached to the latest published release. The first public release is being prepared; no APK is available here yet.
+[Download the latest signed Android APK](https://github.com/guileston13/Saag-Releases/releases/latest/download/saag.apk) or view [release notes and checksums](https://github.com/guileston13/Saag-Releases/releases/latest). The first downloadable build is version 1.0.7, a pilot release. Physical-phone testing is still pending before wider promotion.
 
 ## Install or update
 
